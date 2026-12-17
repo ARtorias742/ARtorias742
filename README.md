@@ -33,7 +33,6 @@
 - ⚙️ Comfortable across the stack: **bare-metal C → Rust/Go systems → FastAPI/Next.js/Three.js → Docker/AWS**
 - 🧠 Shipping **neuroinformatics and computational neuroscience** projects: BCI motor control, brain connectivity, lesion segmentation, seizure prediction, spiking networks
 - 🌱 I learn by building from scratch — then hardening to production grade with tests, BDD, CI, OWASP checks and benchmarks
-- 🏆 Hackathon winner — MeloSynthiaAI team project
 
 **💬 Ask me about:** `Rust systems` · `C internals` · `Go concurrency` · `LLM/RAG pipelines` · `computational neuroscience` · `procedural 3D space art`
 
