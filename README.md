@@ -10,8 +10,6 @@
 *I build low-level systems from scratch, then harden them to production grade — tests, CI, security, benchmarks.*
 
 [![GitHub](https://img.shields.io/badge/GitHub-ARtorias742-181717?style=for-the-badge&logo=github)](https://github.com/ARtorias742)
-[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-ARtOrias11-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/ARtOrias11)
-[![Kaggle](https://img.shields.io/badge/Kaggle-artorias12-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/artorias12)
 ![Profile views](https://komarev.com/ghpvc/?username=ARtorias742&label=Profile%20views&style=for-the-badge)
 
 </div>
@@ -36,7 +34,6 @@
 - 🧠 Shipping **neuroinformatics and computational neuroscience** projects: BCI motor control, brain connectivity, lesion segmentation, seizure prediction, spiking networks
 - 🌱 I learn by building from scratch — then hardening to production grade with tests, BDD, CI, OWASP checks and benchmarks
 - 🏆 Hackathon winner — MeloSynthiaAI team project
-- 📫 Reach me via issues/discussions on any repo · [Hugging Face](https://huggingface.co/ARtOrias11) · [Kaggle](https://www.kaggle.com/artorias12)
 
 **💬 Ask me about:** `Rust systems` · `C internals` · `Go concurrency` · `LLM/RAG pipelines` · `computational neuroscience` · `procedural 3D space art`
 
@@ -100,7 +97,6 @@ Original procedural space art — every GIF is generated frame-by-frame in Pytho
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat&logo=threedotjs&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
 
