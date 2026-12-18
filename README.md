@@ -173,3 +173,9 @@ Read-only scan with the Git_care_Taker scanner (`run.py scan ARtorias742/<repo>`
 ⭐ Star something if it helped you learn — issues and PRs welcome everywhere.
 
 </div>
+
+---
+
+## License
+
+GPL-3.0-or-later — see [LICENSE](LICENSE).
